@@ -1,0 +1,17 @@
+# Variables de entorno
+.env
+.env.*
+
+# Permitir plantilla de variables
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
