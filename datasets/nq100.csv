@@ -1,0 +1,102 @@
+﻿Symbol,Company,Sector
+AAPL,Apple Inc.,Tecnología
+MSFT,Microsoft Corporation,Tecnología
+NVDA,NVIDIA Corporation,Tecnología
+AMZN,"Amazon.com, Inc.",Consumo discrecional
+AVGO,Broadcom Inc.,Tecnología
+META,"Meta Platforms, Inc.",Servicios de comunicación
+SPCX,Space Exploration Technologies Corp.,Industriales
+AMD,"Advanced Micro Devices, Inc.",Tecnología
+TSLA,"Tesla, Inc.",Consumo discrecional
+MU,"Micron Technology, Inc.",Tecnología
+WMT,Walmart Inc.,Consumo básico
+ANT,"Anthropic, PBC",Tecnología
+GOOGL,Alphabet Inc. (Class A),Servicios de comunicación
+GOOG,Alphabet Inc. (Class C),Servicios de comunicación
+CSCO,"Cisco Systems, Inc.",Tecnología
+PLTR,Palantir Technologies Inc.,Tecnología
+COST,Costco Wholesale Corporation,Consumo básico
+PANW,"Palo Alto Networks, Inc.",Tecnología
+INTC,Intel Corporation,Tecnología
+CRWD,"CrowdStrike Holdings, Inc.",Tecnología
+TXN,Texas Instruments Incorporated,Tecnología
+NFLX,"Netflix, Inc.",Servicios de comunicación
+AMGN,Amgen Inc.,Salud
+AMAT,"Applied Materials, Inc.",Tecnología
+LIN,Linde plc,Materiales
+LRCX,Lam Research Corporation,Tecnología
+SHOP,Shopify Inc.,Tecnología
+GILD,"Gilead Sciences, Inc.",Salud
+PEP,"PepsiCo, Inc.",Consumo básico
+TMUS,"T-Mobile US, Inc.",Servicios de comunicación
+KLAC,KLA Corporation,Tecnología
+QCOM,QUALCOMM Incorporated,Tecnología
+ADI,"Analog Devices, Inc.",Tecnología
+FTNT,"Fortinet, Inc.",Tecnología
+ISRG,"Intuitive Surgical, Inc.",Salud
+APP,AppLovin Corporation,Tecnología
+MRVL,"Marvell Technology, Inc.",Tecnología
+STX,Seagate Technology Holdings plc,Tecnología
+VRTX,Vertex Pharmaceuticals Incorporated,Salud
+WDC,Western Digital Corporation,Tecnología
+ADP,"Automatic Data Processing, Inc.",Industriales
+ASML,ASML Holding N.V.,Tecnología
+SBUX,Starbucks Corporation,Consumo discrecional
+BKNG,Booking Holdings Inc.,Consumo discrecional
+REGN,"Regeneron Pharmaceuticals, Inc.",Salud
+MAR,"Marriott International, Inc.",Consumo discrecional
+MRNA,"Moderna, Inc.",Salud
+SNDK,Sandisk Corporation,Tecnología
+CEG,Constellation Energy Corporation,Servicios públicos
+CMCSA,Comcast Corporation,Servicios de comunicación
+CSX,CSX Corporation,Industriales
+CTAS,Cintas Corporation,Industriales
+MNST,Monster Beverage Corporation,Consumo básico
+MDLZ,"Mondelez International, Inc.",Consumo básico
+SNPS,"Synopsys, Inc.",Tecnología
+ADBE,Adobe Inc.,Tecnología
+HLT,Hilton Worldwide Holdings Inc.,Consumo discrecional
+ARM,Arm Holdings plc,Tecnología
+ABNB,"Airbnb, Inc.",Consumo discrecional
+CDNS,"Cadence Design Systems, Inc.",Tecnología
+GM,General Motors Company,Consumo discrecional
+MELI,"MercadoLibre, Inc.",Consumo discrecional
+HON,Honeywell International Inc.,Industriales
+INTU,Intuit Inc.,Tecnología
+ORLY,"O'Reilly Automotive, Inc.",Consumo discrecional
+DASH,"DoorDash, Inc.",Consumo discrecional
+MPWR,"Monolithic Power Systems, Inc.",Tecnología
+AEP,"American Electric Power Company, Inc.",Servicios públicos
+NXPI,NXP Semiconductors N.V.,Tecnología
+DDOG,"Datadog, Inc.",Tecnología
+ROST,"Ross Stores, Inc.",Consumo discrecional
+KMB,Kimberly-Clark Corporation,Consumo básico
+FAST,Fastenal Company,Industriales
+PDD,PDD Holdings Inc.,Consumo discrecional
+IDXX,"IDEXX Laboratories, Inc.",Salud
+LITE,Lumentum Holdings Inc.,Tecnología
+PCAR,PACCAR Inc,Industriales
+HONA,Honeywell Aerospace Inc.,Industriales
+XEL,Xcel Energy Inc.,Servicios públicos
+CCEP,Coca-Cola Europacific Partners PLC,Consumo básico
+FANG,"Diamondback Energy, Inc.",Energía
+BKR,Baker Hughes Company,Energía
+KDP,Keurig Dr Pepper Inc.,Consumo básico
+PYPL,"PayPal Holdings, Inc.",Servicios financieros
+ADSK,"Autodesk, Inc.",Tecnología
+EXC,Exelon Corporation,Servicios públicos
+ROP,"Roper Technologies, Inc.",Tecnología
+FER,Ferrovial N.V.,Industriales
+PAYX,"Paychex, Inc.",Industriales
+TRI,Thomson Reuters Corporation,Industriales
+TTWO,"Take-Two Interactive Software, Inc.",Servicios de comunicación
+GEHC,GE HealthCare Technologies Inc.,Salud
+MDLN,Medline Inc.,Salud
+AXON,"Axon Enterprise, Inc.",Industriales
+ALAB,"Astera Labs, Inc.",Tecnología
+TER,"Teradyne, Inc.",Tecnología
+RKLB,Rocket Lab Corporation,Industriales
+WDAY,"Workday, Inc.",Tecnología
+CPRT,"Copart, Inc.",Industriales
+MSTR,Strategy Inc,Tecnología
+NBIS,Nebius Group N.V.,Tecnología
