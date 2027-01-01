@@ -5,6 +5,8 @@ import pandas as pd
 import requests
 import os 
 from dotenv import load_dotenv
+import numpy as np
+import matplotlib.pyplot as plt
 
 #Un periodo de un año por defecto
 DEFAULT_DATE = dt.date.today() - dt.timedelta(396)
@@ -79,6 +81,67 @@ def get_data(*tickers, key, path='files',date=DEFAULT_DATE):
             print(ticker)
 
 
+def get_precios_cierre(folder='files',adj_close=False):
+    """
+    devuelve archivo con los precios de cierre
+    puedo elegir el tipo de cierre a devolver
+    """
+    files = [file for file in os.listdir(folder) if not file.startswith('0')]
+
+    closes = pd.DataFrame()
+    for file in files:
+        if adj_close:
+            df = pd.DataFrame(pd.read_csv(f"{folder}/{file}",
+                                          index_col='date')['adjusted_close'])
+            df = df.rename(columns={'adjusted_close':file[:-4]})
+        else:
+            df = pd.DataFrame(pd.read_csv(f"{folder}/{file}",
+                                                      index_col='date')['close'])
+            df = df.rename(columns={'close':file[:-4]})
+
+            if closes.empty:
+                closes = df
+            else:
+                closes = pd.concat([closes, df], axis = 1)
+    closes.to_csv(f"{folder}/0-closes.csv")
+    return closes
+
+
+def get_rendimiento_cierres(folder, filename):
+    """
+    Devuelve los rendiminetos de los cierres
+    """
+    try:
+        data = pd.read_csv(f"{folder}/{filename}", index_col=['date'])
+
+    except Exception as e:
+            print(f"Hay un problema{e}")
+    return np.log(data).diff().dropna()
+
+def get_corr(data):
+    """
+    Obtener las correlaciones de los cierres
+    """
+    return data.corr()
+
+def plot_cierres(closes, relative=False):
+    """
+    plot cierres, relativos o absulutos de las securities
+    """
+    if closes.endswith('.csv'):
+        closes = pd.read_csv(closes, index_col=['date'])
+    else:
+        closes = pd.read_excel(closes, index_col=['date'])
+    if relative:
+        relative_change = closes / closes.iloc[0] - 1
+        relative_change.plot()
+        plt.axhline(0, c='r',ls='--')
+        plt.grid(axis='y')
+        plt.show()
+    else:
+        closes.plot()
+        plt.grid(axis='y')
+        plt.show()
 
 def main():
     load_dotenv()
@@ -89,6 +152,10 @@ def main():
     #print(obtener_tipo(get_exchange_data(key)))
     nq = get_nq()
     #get_data(*nq, key=key, path='all_nq')
-    get_data("AAPL","MSFT","NVDA", key=key, path='3_best')
+    #get_data("AAPL","MSFT","NVDA", key=key, path='3_best')
+    #get_precios_cierre(folder='3_best')
+    #print(get_rendimiento_cierres("all_nq","0-closes.csv"))
+    #print(get_corr(get_rendimiento_cierres("all_nq","0-closes.csv")))
+    plot_cierres('3_best/0-closes.csv',relative=True)
 if __name__ == '__main__':
     main()
